@@ -3,18 +3,8 @@
   "channelName": "Scanderia",
   "handle": "@Scanderia",
   "slug": "scanderia",
-  "lastUpdate": "2026-12-07T13:36:37.306Z",
+  "lastUpdate": "2026-12-07T14:17:44.637Z",
   "videos": [
-    {
-      "id": "O9sJ6Yks3iA",
-      "title": "Peut-on ENCORE faire confiance à Claude et ChatGPT ? #Octogonetech",
-      "url": "https://www.youtube.com/watch?v=O9sJ6Yks3iA",
-      "publishedAt": "2026-12-06T21:13:33.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/O9sJ6Yks3iA/hqdefault.jpg",
-      "durationSec": 8618,
-      "summary": null,
-      "_noTranscript": true
-    },
     {
       "id": "Orw1pkkZ3m8",
       "title": "Trump, Poutine, Xi : un nouvel ordre mondial est-il en train de naître ? #octogone96",
@@ -83,6 +73,29 @@
         "takeaway": "Nous assistons à un moment charnière où l'IA passe d'une curiosité technologique à une infrastructure de pouvoir rival de la nation-État. Les trois trajectoires observées—criminalité distribuée, concentration industrielle, armes autonomes—convergent vers une réalité où seuls ceux maîtrisant localement l'IA conserveront une forme d'autonomie. La démocratisation technique n'est pas un luxe mais une nécessité existentielle pour l'agentivité humaine dans la décennie suivante."
       },
       "summarizedAt": "2026-10-26T07:38:48.859Z"
+    },
+    {
+      "id": "yv2R9NV01cE",
+      "title": "Pétrole russe : le point de rupture entre Washington et Kiev ? #octogone94",
+      "url": "https://www.youtube.com/watch?v=yv2R9NV01cE",
+      "publishedAt": "2026-10-11T09:47:58.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/yv2R9NV01cE/hqdefault.jpg",
+      "durationSec": 2492,
+      "summary": {
+        "tldr": "Trump menace de couper le renseignement américain à l'Ukraine si elle continue à frapper les terminaux pétroliers russes, car il a besoin du diesel russe. Cette tension révèle un point de rupture entre Washington et Kiev sur la question énergétique, tandis que les marchés financiers mondiaux se destabilisent face à l'inflation, l'endettement souverain et une bulle de l'IA financée par de l'argent inexistant.",
+        "thesis": "La géopolitique énergétique et les crises financières mondiales convergent pour créer un environnement d'instabilité où les intérêts économiques des États-Unis priment sur le soutien à l'Ukraine, et où les bulles spéculatives (notamment l'IA) menacent de s'effondrer en transférant les pertes aux contribuables.",
+        "arguments": [
+          "Trump utilise le renseignement comme levier de négociation auprès de l'Ukraine : en menaçant de couper les informations si Kiev continue à frapper les infrastructures pétrolières russes, Trump signale que ses besoins énergétiques (le **diesel russe** à bas prix) passent avant le soutien militaire ukrainien. Cette pression démontre un réalignement géopolitique où l'énergie devient l'enjeu central.",
+          "Le **choc énergétique** se diffuse globalement et crée des tensions économiques majeures : le prix du diesel américain dépasse 6,5 dollars le galon (75% plus cher qu'un an auparavant), affectant l'agriculture (récolte de canne à sucre en Louisiane) et les consommateurs. L'inflation de la zone euro atteint 3,8% officiellement mais 7% en réalité selon les mesures alternatives, tirée principalement par les prix de l'énergie.",
+          "Les dettes souveraines entrent dans une zone dangereuse : la France se négocie désormais à des rendements supérieurs à ses propres grandes entreprises (Air Liquid a emprunté à taux plus bas que l'État français), un renversement historique. Le taux français 10 ans a atteint 4,92% (contre 5,69% pour les États-Unis), les plus hauts depuis 2002, signalant que **l'État est jugé par les marchés comme plus risqué que ses propres sociétés**.",
+          "Le marché du crédit américain se désagrège sous la pression : **12,2% des prêts commerciaux immobiliers titrisés (CMBS) sont en défaut** en septembre, deuxième niveau plus élevé jamais enregistré. Les prêts à effet de levier en détresse cotant sous 60 cents par dollar atteignent 65 milliards de dollars (contre 40 milliards un an plus tôt), un pic depuis mars 2020.",
+          "La bulle de l'intelligence artificielle repose sur des investissements massifs sans rentabilité réalisée : selon l'économiste Michael Hudson, sept grands groupes auraient emprunté ou engagé jusqu'à 3000 milliards de dollars dans l'IA sans que les profits soient au rendez-vous. Nvidia authorise seule 150 milliards de dollars de rachats d'actions pour maintenir le cours, un **signal de rançon de protection** typique des bulles financières.",
+          "La **BCE réduit son bilan de 95 milliards d'euros** au Q3 malgré la flambée des taux, ce qui signifie qu'elle retire progressivement le soutien monétaire à la zone euro à un moment où les tensions endettées s'accélèrent. Les prêts aux banques ont diminué de 98%, tandis que le portefeuille obligataire recule d'un tiers, créant une vulnérabilité systémique.",
+          "Les stablecoins se généralisent comme contournement des sanctions : **84% des portefeuilles crypto sanctionnés pour liens avec l'Iran utilisent l'USDT**, ce qui révèle que les régimes sanctionnés recourent massivement aux crypto-monnaies centralisées. Inversement, Visa, Mastercard et Stripe lancent leur propre stablecoin (EUSD), signalant que le système financier traditionnel se numérialise progressivement face aux défaillances du système fiat."
+        ],
+        "takeaway": "Le monde fait face à une convergence de crises : l'énergie devient une arme géopolitique (Trump vs Ukraine sur le diesel russe), les dettes souveraines se destabilisent (la France considérée comme plus risquée que ses entreprises), les marchés du crédit s'effondrent (défauts de CMBS à 12,2%), et les bulles spéculatives (IA, rachat d'actions Nvidia) menacent d'exploser. Les banques centrales réduisent leurs soutiens monétaires juste au moment où les tensions s'accélèrent, ce qui suggère un point de rupture structurel du système financier mondial dans les 12 à 24 mois à venir."
+      },
+      "summarizedAt": "2026-12-07T14:17:44.637Z"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "channelName": "Le Monde Moderne",
   "handle": "@LeMondeModerne",
   "slug": "lemondemoderne",
-  "lastUpdate": "2026-12-07T13:37:54.205Z",
+  "lastUpdate": "2026-12-07T14:18:05.135Z",
   "videos": [
     {
       "id": "v78iz4jzixs",
@@ -67,14 +67,27 @@
       "summarizedAt": "2026-12-07T13:37:50.902Z"
     },
     {
-      "id": "q0ZLTi3SLks",
-      "title": "Diner chez Gérard, Sanchez défait en Espagne, USAID le scandale continue",
-      "url": "https://www.youtube.com/watch?v=q0ZLTi3SLks",
-      "publishedAt": "2026-11-30T10:33:24.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/q0ZLTi3SLks/hqdefault.jpg",
-      "durationSec": 7048,
-      "summary": null,
-      "_error": "Unexpected non-whitespace character after JSON at position 120 (line 13 column 1)"
+      "id": "nuG6sl_VvHI",
+      "title": "Le candidat qu'ils n'attendaient pas !",
+      "url": "https://www.youtube.com/watch?v=nuG6sl_VvHI",
+      "publishedAt": "2026-11-27T13:35:22.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/nuG6sl_VvHI/hqdefault.jpg",
+      "durationSec": 5220,
+      "summary": {
+        "tldr": "Frédéric Bastien annonce sa candidature à la présidentielle 2027 en tant que « méta-candidat » au nom du PIC, un mouvement citoyen pour l'instauration d'une démocratie référendaire. Il explique que l'objectif n'est pas de conquérir le pouvoir mais de mettre en place deux référendums permettant aux citoyens de voter une constitution d'urgence et de gouverner directement, sur le modèle suisse.",
+        "thesis": "Le système électoral français est un « terrain miné » contrôlé par une oligarchie, mais il constitue le seul levier légal pour amorcer une véritable transformation démocratique. La stratégie du PIC consiste à « hacker » ce système en se présentant avec l'engagement de rendre le pouvoir au peuple via des mécanismes de démocratie participative et de révocabilité des mandataires, plutôt que de chercher l'affrontement violent.",
+        "arguments": [
+          "Le système actuel est une « supercherie » électorale : l'élection présidentielle est un spectacle où les candidats incarnent des offres marketing préconçues, créant l'illusion d'un choix démocratique alors qu'une **oligarchie élective de l'entre-soi** perpétue en réalité ses intérêts. Les médias recyclent les contradictions en spectacle pour occuper l'attention du peuple sur des faux débats (exemple : la guerre en Ukraine), empêchant une véritable expression populaire via un phénomène que **Walter Lippmann appelle la fabrique du consentement** – non pas en dictant quoi penser, mais à quoi penser.",
+          "L'abstentionnisme massif (premier parti de France) révèle une démission collective face au système, mais il est exploité par l'oligarchie pour maintenir le statu quo. Les spin doctors du pouvoir connaissent ce désengagement et l'intègrent dans leurs stratégies, ce qui explique pourquoi le PIC doit « exploiter cette phase de transition » en mobilisant précisément ces abstentionnistes. L'idée est de montrer que le système est truqué tout en l'utilisant contre lui-même, contrairement à Coluche qui a échoué faute de logistique.",
+          "La **théorie des jeux formalisée par Axelrod** et le concept d'**intelligence collective** (décider comment on décide) structurent l'approche du PIC : il faut réunir des gens radicalement différents (gauche, droite, neutres) pour que la délibération produise une véritable excellence décisionnelle. Cela signifie que contrairement aux mouvements traditionnels, le PIC n'a pas d'idéologie imposée mais un processus démocratique inclusif où la contradiction intense est recherchée pour valider les décisions.",
+          "Le système constitutionnel français contient un « vice originel » depuis le 8 juillet 1789 : **l'abolition du mandat impératif** qui protège les politiciens de toute révocation en cours de mandat, contrairement à n'importe quel salarié dans une entreprise. La proposition du PIC instaure la **révocabilité des mandataires** et les **sessions référendaires trimestrielles** (jusqu'à 12 questions par trimestre, soit 48 par an) pour permettre une gouvernance collégiale à la suisse où le peuple peut constamment ajuster la direction politique.",
+          "L'élection est rejetée comme solution par certains (Étienne Chouard, anarchistes) au profit d'une « révolution » violente, mais cette approche crée deux problèmes : d'une part l'État manipule les mouvements révolutionnaires (infiltration, Black Blocs) pour les délégitimer ; d'autre part, il n'existe aucune preuve historique que la violence seule produit un changement durable sans retour à l'autoritarisme. Le PIC propose donc une **voie médiane pacifique** : utiliser le terrain électoral comme un hack légal pour imposer des règles du jeu démocratiques définitives.",
+          "La constitution d'urgence proposée par le PIC est **techniquement béton et juriquement irréfutable** : elle s'appuie sur le précédent suisse (178 ans de démocratie référendaire) et prévoit que les citoyens formulent les questions référendaires (via des panels citoyens comme en Oregon), évitant ainsi les pièges des questions mal formulées qui influencent les réponses. Le peuple ne vote pas sur des offres politiques empaquetées, mais sur des questions précises qu'il a délibérément construites.",
+          "L'accès au scrutin (500 parrainages de maires) sera obtenu en interpellant les maires eux-mêmes dépossédés d'autonomie par le système centralisé français. Le PIC cible spécifiquement l'abstentionnisme des maires (désengagement massif face aux parrainage publics depuis Hollande) en proposant l'anonymat des parrainages comme première revendication commune, ce qui crée une alliance inédite entre citoyens mobilisés et élus locaux frustrés. Contrairement aux offres marketing politiques classiques, le PIC ne parle pas de lui mais des préoccupations des maires."
+        ],
+        "takeaway": "Le PIC représente une tentative de transformation systémique via le seul terrain légal disponible (l'élection), en misant sur l'instauration d'une **démocratie référendaire permanente** et d'une **revocabilité des mandataires** pour transférer réellement le pouvoir au peuple. Bien que techniquement audacieux et constitutionnellement solide, le succès repose sur une mobilisation massive des abstentionnistes et des élus locaux désabusés. L'enjeu ultime est de passer d'une démocratie électorale spectaculaire (où l'illusion du choix prévaut) à une démocratie participative où le citoyen formuler les questions et tranche les débats via des référendums réguliers, à l'instar de la Suisse."
+      },
+      "summarizedAt": "2026-12-07T14:18:05.135Z"
     }
   ]
 }
